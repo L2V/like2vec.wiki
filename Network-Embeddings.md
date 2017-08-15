@@ -17,8 +17,8 @@ DeepWalk is an unsupervised learning algorithm that learns a vector representati
  publisher = {ACM},
  address = {New York, NY, USA},
  keywords = {deep learning, latent representations, learning with partial labels, network classification, online learning, social networks},
-}```
-
+}
+```
 
 # Node2Vec
 
